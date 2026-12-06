@@ -19,5 +19,5 @@ function getComputerChoice() {
     console.log(message);
 }
 
-
+console.log("Bot:")
 getComputerChoice()
