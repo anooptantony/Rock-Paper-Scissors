@@ -4,30 +4,95 @@ off. Then it is limited to the digit '2'. Thus the possible outputs are:
 'Scissors' respectively.------------------------------------------------------*/
 function getComputerChoice() {
     let random_number = Math.floor(Math.random() * 3);
-    let message;
+    let computer_choice;
 
     if (random_number === 0) {
-        message = 'Rock'; // 0 = Rock
+        computer_choice = 'rock'; // 0 = Rock
     }
     else if (random_number === 1) {
-        message = 'Paper'; // 1 = Paper
+        computer_choice = 'paper'; // 1 = Paper
     }
     else if (random_number === 2) {
-        message = 'Scissors'; // 2 = Scissors
+        computer_choice = 'scissors'; // 2 = Scissors
     }
 
-    console.log(`Bot  : ${message}`);
+    return computer_choice;
 }
 
-/* This function will collect a user input and returns the value--------------*/
+/* This function will collect a Human input and returns the value-------------*/
 function getHumanChoice() {
     let human_choice = prompt("Rock...Paper...Scissors");
-    console.log(`Human: ${human_choice}`);
+    return human_choice;
 }
 
+// This function collects the Human & Computer choices, calculate the winner,
+// update the score, display the winner and score.
+function playRound(humanChoice, computerChoice) {
+    console.log(`Human: ${humanChoice}`);
+    console.log(`Bot: ${computerChoice}`);
+
+    let winner_message;
+
+    if (humanChoice === 'rock') {
+        if (computerChoice === 'rock') {
+            winner_message = 'Tie';
+        }
+        else if (computerChoice === 'paper') {
+            winner_message = 'Bot wins';
+            computerScore = computerScore + 1;
+        }
+        else if (computerChoice === 'scissors') {
+            winner_message = 'Human wins';
+            humanScore = humanScore + 1;
+        }
+    }
+
+    if (humanChoice === 'paper') {
+        if (computerChoice === 'rock') {
+            winner_message = 'Human wins';
+            humanScore = humanScore + 1;
+        }
+        else if (computerChoice === 'paper') {
+            winner_message = 'Tie';
+        }
+        else if (computerChoice === 'scissors') {
+            winner_message = 'Bot wins';
+            computerScore = computerScore + 1;
+        }
+    }
+
+    if (humanChoice === 'scissors') {
+        if (computerChoice === 'rock') {
+            winner_message = 'Bot wins';
+            computerScore = computerScore + 1;
+        }
+        else if (computerChoice === 'paper') {
+            winner_message = 'Human wins';
+            humanScore = humanScore + 1;
+        }
+        else if (computerChoice === 'scissors') {
+            winner_message = 'Tie';
+        }
+    }
+
+    console.log(winner_message);
+    console.log(`Human score: ${humanScore}`);
+    console.log(`Computer score: ${computerScore}`);
+}
+
+//------------------------------------------------------------------------------
+//---------------------- Game flow starts from here ----------------------------
+//------------------------------------------------------------------------------
 
 // Initializing scores to zero--------------------------------------------------
 let humanScore = 0;
 let computerScore = 0;
 
 
+// Collecting choices-----------------------------------------------------------
+let humanSelection = getHumanChoice();
+let computerSelection = getComputerChoice();
+
+
+// Calling the playRound function-----------------------------------------------
+playRound(humanSelection, computerSelection);
