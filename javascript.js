@@ -1,7 +1,7 @@
 /* This function will generate a random number between 0 & 1. Then it is rounded
 off. Then it is limited to the digit '2'. Thus the possible outputs are:
 '0', '1', '2'. Then these three results are assigned to 'Rock', 'Paper', 
-'Scissors' respectively. */
+'Scissors' respectively.------------------------------------------------------*/
 function getComputerChoice() {
     let random_number = Math.floor(Math.random() * 3);
     let message;
@@ -19,8 +19,15 @@ function getComputerChoice() {
     console.log(`Bot  : ${message}`);
 }
 
-/* This function will collect a user input and returns the value */
+/* This function will collect a user input and returns the value--------------*/
 function getHumanChoice() {
     let human_choice = prompt("Rock...Paper...Scissors");
     console.log(`Human: ${human_choice}`);
 }
+
+
+// Initializing scores to zero--------------------------------------------------
+let humanScore = 0;
+let computerScore = 0;
+
+
