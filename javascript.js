@@ -22,6 +22,7 @@ function getComputerChoice() {
 /* This function will collect a Human input and returns the value-------------*/
 function getHumanChoice() {
     let human_choice = prompt("Rock...Paper...Scissors");
+
     return human_choice;
 }
 
@@ -39,36 +40,36 @@ function playRound(humanChoice, computerChoice) {
         }
         else if (computerChoice === 'paper') {
             winner_message = 'Bot wins';
-            computerScore = computerScore + 1;
+            computerScore += 1;
         }
         else if (computerChoice === 'scissors') {
             winner_message = 'Human wins';
-            humanScore = humanScore + 1;
+            humanScore += 1;
         }
     }
 
     if (humanChoice === 'paper') {
         if (computerChoice === 'rock') {
             winner_message = 'Human wins';
-            humanScore = humanScore + 1;
+            humanScore += 1;
         }
         else if (computerChoice === 'paper') {
             winner_message = 'Tie';
         }
         else if (computerChoice === 'scissors') {
             winner_message = 'Bot wins';
-            computerScore = computerScore + 1;
+            computerScore += 1;
         }
     }
 
     if (humanChoice === 'scissors') {
         if (computerChoice === 'rock') {
             winner_message = 'Bot wins';
-            computerScore = computerScore + 1;
+            computerScore += 1;
         }
         else if (computerChoice === 'paper') {
             winner_message = 'Human wins';
-            humanScore = humanScore + 1;
+            humanScore += 1;
         }
         else if (computerChoice === 'scissors') {
             winner_message = 'Tie';
@@ -76,23 +77,64 @@ function playRound(humanChoice, computerChoice) {
     }
 
     console.log(winner_message);
-    console.log(`Human score: ${humanScore}`);
-    console.log(`Computer score: ${computerScore}`);
+
 }
+
+
+
+// This function calls the 'playRound' function 5 times, at the end displays the
+// winner and total score.
+function playGame() {
+    
+    let humanSelection;
+    let computerSelection;
+
+
+    // Calling 'playRound' function 5 times
+    humanSelection = getHumanChoice();
+    computerSelection = getComputerChoice();
+    playRound(humanSelection, computerSelection);
+    humanSelection = getHumanChoice();
+    computerSelection = getComputerChoice();
+    playRound(humanSelection, computerSelection);
+    humanSelection = getHumanChoice();
+    computerSelection = getComputerChoice();
+    playRound(humanSelection, computerSelection);
+    humanSelection = getHumanChoice();
+    computerSelection = getComputerChoice();
+    playRound(humanSelection, computerSelection);
+    humanSelection = getHumanChoice();
+    computerSelection = getComputerChoice();
+    playRound(humanSelection, computerSelection);
+
+}
+
 
 //------------------------------------------------------------------------------
 //---------------------- Game flow starts from here ----------------------------
 //------------------------------------------------------------------------------
+
 
 // Initializing scores to zero--------------------------------------------------
 let humanScore = 0;
 let computerScore = 0;
 
 
-// Collecting choices-----------------------------------------------------------
-let humanSelection = getHumanChoice();
-let computerSelection = getComputerChoice();
+// Calling the playGame function------------------------------------------------
+playGame();
 
 
-// Calling the playRound function-----------------------------------------------
-playRound(humanSelection, computerSelection);
+// Displaying scores------------------------------------------------------------
+console.log(`Human score: ${humanScore}`);
+console.log(`Computer score: ${computerScore}`);
+
+// Identifying and displaying the winner----------------------------------------
+if (humanScore > computerScore) {
+    console.log(`The winner is Human`);
+}
+
+else {
+    console.log(`The winner is Computer`);
+}
+
+// End of the game--------------------------------------------------------------
