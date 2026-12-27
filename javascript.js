@@ -1,7 +1,7 @@
 /* This function will generate a random number between 0 & 1. Then it is rounded
 off. Then it is limited to the digit '2'. Thus the possible outputs are:
 '0', '1', '2'. Then these three results are assigned to 'Rock', 'Paper', 
-'Scissors' respectively.------------------------------------------------------*/
+'Scissors' respectively. */
 function getComputerChoice() {
     let random_number = Math.floor(Math.random() * 3);
     let computer_choice;
@@ -26,8 +26,8 @@ function getHumanChoice() {
     return human_choice;
 }
 
-// This function collects the Human & Computer choices, calculate the winner,
-// update the score, display the winner and score.
+/* This function collects the Human & Computer choices, calculate the winner,
+update the score, display the winner and score. */
 function playRound(humanChoice, computerChoice) {
     console.log(`Human: ${humanChoice}`);
     console.log(`Bot: ${computerChoice}`);
@@ -82,15 +82,15 @@ function playRound(humanChoice, computerChoice) {
 
 
 
-// This function calls the 'playRound' function 5 times, at the end displays the
-// winner and total score.
+/* This function calls the 'playRound' function 5 times, at the end displays the
+winner and total score. */
 function playGame() {
     
     let humanSelection;
     let computerSelection;
 
 
-    // Calling 'playRound' function 5 times
+    /* Calling 'playRound' function 5 times */
     humanSelection = getHumanChoice();
     computerSelection = getComputerChoice();
     playRound(humanSelection, computerSelection);
@@ -110,25 +110,25 @@ function playGame() {
 }
 
 
-//------------------------------------------------------------------------------
-//---------------------- Game flow starts from here ----------------------------
-//------------------------------------------------------------------------------
+/* -----------------------------------------------------------------------------
+------------------------ Game flow starts from here ----------------------------
+----------------------------------------------------------------------------- */
 
 
-// Initializing scores to zero--------------------------------------------------
+/* Initializing scores to zero----------------------------------------------- */
 let humanScore = 0;
 let computerScore = 0;
 
 
-// Calling the playGame function------------------------------------------------
-playGame();
+/* Calling the playGame function--------------------------------------------- */
+// playGame();
 
 
-// Displaying scores------------------------------------------------------------
+/* Displaying scores--------------------------------------------------------- */
 console.log(`Human score: ${humanScore}`);
 console.log(`Computer score: ${computerScore}`);
 
-// Identifying and displaying the winner----------------------------------------
+/* Identifying and displaying the winner------------------------------------- */
 if (humanScore > computerScore) {
     console.log(`The winner is Human`);
 }
@@ -137,4 +137,4 @@ else {
     console.log(`The winner is Computer`);
 }
 
-// End of the game--------------------------------------------------------------
+/* End of the game----------------------------------------------------------- */

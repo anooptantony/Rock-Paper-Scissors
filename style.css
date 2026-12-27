@@ -1,0 +1,12 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+#heading {
+    background-color: lightblue;
+    border-radius: 8px;
+    color: #1A237E;
+    font-family: 'Press Start 2P', monospace;
+    
+    padding: 10px;
+}

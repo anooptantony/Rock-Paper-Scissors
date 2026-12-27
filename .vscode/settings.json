@@ -1,3 +1,5 @@
 {
-    "editor.fontFamily": "'JetBrains Mono', monospace"
+    "editor.fontFamily": "'JetBrains Mono', monospace",
+    "editor.fontSize": 14,
+    "editor.renderLineHighlight": "gutter"
 }
