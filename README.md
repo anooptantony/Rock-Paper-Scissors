@@ -1,5 +1,7 @@
 # Rock-Paper-Scissors
 
+# To do in code
+
 In our UI, the player should be able to play the game by clicking on buttons rather than typing their answer in a prompt.
 
 For now, remove the logic that plays exactly five rounds.
@@ -11,6 +13,10 @@ Add a div for displaying results and change all of your console.logs into DOM me
 Display the running score, and announce a winner of the game once one player reaches 5 points.
 
 You will likely have to refactor (rework/rewrite) your original code to make it work for this. That’s OK!
+
+--------------------------------------------------------------------------------------------------------------------------
+
+# To do in git
 
 Once you’re all done with your UI and made sure everything’s satisfactory, ensure all of your changes are committed to the 
 rps-ui branch with git status before continuing.
