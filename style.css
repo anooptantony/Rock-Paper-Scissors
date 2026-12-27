@@ -1,12 +1,12 @@
 body {
-    font-family: 'Inter', sans-serif;
+    font-family: 'Playfair Display', Georgia, serif;
 }
 
 #heading {
     background-color: lightblue;
     border-radius: 8px;
     color: #1A237E;
-    font-family: 'Press Start 2P', monospace;
-    
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: large;
     padding: 10px;
 }
