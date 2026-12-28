@@ -3,8 +3,8 @@ body {
 }
 
 #heading {
-    background-color: lightblue;
-    border: 2px solid rgb(141, 183, 78);
+    background-color: #eae4e9;
+    border: 5px solid rgb(141, 183, 78);
     border-radius: 8px;
     color: #1A237E;
     display: flex;
@@ -25,4 +25,88 @@ body {
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
+}
+
+#hero {
+    background-color: #eae4e9;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    height:fit-content;
+    margin-top: 10px;
+}
+
+#hero_text {
+    align-items: center;
+    background-color: #d5aece;
+    border-radius: 10px;
+    color: #560852;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+#button_container {
+    align-items: center;
+    display: flex;
+    gap: 100px;
+    height: 200px;
+    justify-content: center;
+}
+
+#rock_button {
+    background-color: rgb(85, 211, 206);
+    border-radius: 30px;
+    border: 0ch;
+    color:rgb(3, 93, 108);
+    font-size: 25px;
+    font-weight: bold;
+    height: 80px;
+    width: 150px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+#rock_button:active {
+  transform: scale(0.95) translateY(2px);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+#paper_button {
+    background-color: rgb(157, 247, 143);
+    border-radius: 30px;
+    border: 0ch;
+    color: #066923;
+    font-size: 25px;
+    font-weight: bold;
+    height: 80px;
+    width: 150px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+#paper_button:active {
+  transform: scale(0.95) translateY(2px);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+#scissors_button {
+    background-color: rgb(217, 55, 30);
+    border-radius: 30px;
+    border: 0ch;
+    color: #650513;
+    font-size: 25px;
+    font-weight: bold;
+    height: 80px;
+    width: 150px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+#scissors_button:active {
+  transform: scale(0.95) translateY(2px);
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
 }
