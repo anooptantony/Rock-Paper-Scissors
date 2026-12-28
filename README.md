@@ -2,7 +2,7 @@
 
 # To do in code
 
-In our UI, the player should be able to play the game by clicking on buttons rather than typing their answer in a prompt.
+# In our UI, the player should be able to play the game by clicking on buttons rather than typing their answer in a prompt.
 
 For now, remove the logic that plays exactly five rounds.
 
