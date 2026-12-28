@@ -4,9 +4,25 @@ body {
 
 #heading {
     background-color: lightblue;
+    border: 2px solid rgb(141, 183, 78);
     border-radius: 8px;
     color: #1A237E;
+    display: flex;
     font-family: 'Playfair Display', Georgia, serif;
     font-size: large;
-    padding: 10px;
+    padding: 8px;
+}
+
+#game_image {
+    border-radius: 8px;
+    display: flex;
+}
+
+#game_name {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
