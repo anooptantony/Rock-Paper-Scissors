@@ -3,7 +3,6 @@ body {
 }
 
 #heading {
-    background-color: #eae4e9;
     border: 5px solid rgb(141, 183, 78);
     border-radius: 8px;
     color: #1A237E;
@@ -38,7 +37,8 @@ body {
 
 #hero_text {
     align-items: center;
-    background-color: #d5aece;
+    background-color: white;
+    border: 5px solid #d5aece;
     border-radius: 10px;
     color: #560852;
     display: flex;
