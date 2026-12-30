@@ -1,7 +1,4 @@
-/* This function will generate a random number between 0 & 1. Then it is rounded
-off. Then it is limited to the digit '2'. Thus the possible outputs are:
-'0', '1', '2'. Then these three results are assigned to 'Rock', 'Paper', 
-'Scissors' respectively. */
+/* This function will randomly choose a value for computer. */
 function getComputerChoice() {
     let random_number = Math.floor(Math.random() * 3);
     let computer_choice;
@@ -19,93 +16,55 @@ function getComputerChoice() {
     return computer_choice;
 }
 
-/* This function will collect a Human input and returns the value-------------*/
-function getHumanChoice() {
-    let human_choice = prompt("Rock...Paper...Scissors");
-
-    return human_choice;
-}
 
 /* This function collects the Human & Computer choices, calculate the winner,
 update the score, display the winner and score. */
 function playRound(humanChoice, computerChoice) {
-    console.log(`Human: ${humanChoice}`);
-    console.log(`Bot: ${computerChoice}`);
-
-    let winner_message;
+    let winner;
 
     if (humanChoice === 'rock') {
         if (computerChoice === 'rock') {
-            winner_message = 'Tie';
+            winner = 'Tie';
         }
         else if (computerChoice === 'paper') {
-            winner_message = 'Bot wins';
+            winner = 'Computer';
             computerScore += 1;
         }
         else if (computerChoice === 'scissors') {
-            winner_message = 'Human wins';
+            winner = 'Human';
             humanScore += 1;
         }
     }
 
     if (humanChoice === 'paper') {
         if (computerChoice === 'rock') {
-            winner_message = 'Human wins';
+            winner = 'Human';
             humanScore += 1;
         }
         else if (computerChoice === 'paper') {
-            winner_message = 'Tie';
+            winner = 'Tie';
         }
         else if (computerChoice === 'scissors') {
-            winner_message = 'Bot wins';
+            winner = 'Computer';
             computerScore += 1;
         }
     }
 
     if (humanChoice === 'scissors') {
         if (computerChoice === 'rock') {
-            winner_message = 'Bot wins';
+            winner = 'Computer';
             computerScore += 1;
         }
         else if (computerChoice === 'paper') {
-            winner_message = 'Human wins';
+            winner = 'Human';
             humanScore += 1;
         }
         else if (computerChoice === 'scissors') {
-            winner_message = 'Tie';
+            winner = 'Tie';
         }
     }
 
-    console.log(winner_message);
-
-}
-
-
-
-/* This function calls the 'playRound' function 5 times, at the end displays the
-winner and total score. */
-function playGame() {
-    
-    let humanSelection;
-    let computerSelection;
-
-
-    /* Calling 'playRound' function 5 times */
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice();
-    playRound(humanSelection, computerSelection);
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice();
-    playRound(humanSelection, computerSelection);
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice();
-    playRound(humanSelection, computerSelection);
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice();
-    playRound(humanSelection, computerSelection);
-    humanSelection = getHumanChoice();
-    computerSelection = getComputerChoice();
-    playRound(humanSelection, computerSelection);
+    return winner;
 
 }
 
@@ -120,21 +79,39 @@ let humanScore = 0;
 let computerScore = 0;
 
 
-/* Calling the playGame function--------------------------------------------- */
-// playGame();
+/* Initializing selections to null------------------------------------------- */
+let humanSelection = "";
+let computerSelection = "";
 
 
-/* Displaying scores--------------------------------------------------------- */
-console.log(`Human score: ${humanScore}`);
-console.log(`Computer score: ${computerScore}`);
+/* Event listener for 'Rock' button */
+let rock_button = document.getElementById("rock_button");
 
-/* Identifying and displaying the winner------------------------------------- */
-if (humanScore > computerScore) {
-    console.log(`The winner is Human`);
-}
+rock_button.addEventListener("click", () => {
+    humanSelection = "rock";
+    computerSelection = getComputerChoice();
 
-else {
-    console.log(`The winner is Computer`);
-}
+    /* Displaying choices */
+    let choices_div = document.createElement("div");
+    choices_div.textContent = `Human: ${humanSelection} | Computer: ${computerSelection}`;
+    document.body.appendChild(choices_div);
+
+    /* Displaying winner */
+    let winner_message = playRound(humanSelection, computerSelection);
+    let winner_div = document.createElement("div");
+    winner_div.textContent = `Winner: ${winner_message}`;
+    document.body.appendChild(winner_div);
+
+    /* Displaying scores */
+    let score_div = document.createElement("div");
+    score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
+    document.body.appendChild(score_div);
+
+    /* Displaying a line */
+    let underline_div = document.createElement("div");
+    underline_div.textContent = `---------------------------------------------`;
+    document.body.appendChild(underline_div);
+})
+
 
 /* End of the game----------------------------------------------------------- */
