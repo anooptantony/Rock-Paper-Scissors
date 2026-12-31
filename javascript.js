@@ -97,30 +97,8 @@ function play_rock_button() {
 }
 
 
-/* -----------------------------------------------------------------------------
------------------------- Game flow starts from here ----------------------------
------------------------------------------------------------------------------ */
-
-
-/* Initializing scores to zero----------------------------------------------- */
-let humanScore = 0;
-let computerScore = 0;
-
-
-/* Initializing selections to null------------------------------------------- */
-let humanSelection = "";
-let computerSelection = "";
-
-
-/* Event listener for 'Rock' button */
-let rock_button = document.getElementById("rock_button");
-rock_button.addEventListener("click", play_rock_button);
-
-
-/* Event listener for 'Paper' button */
-let paper_button = document.getElementById("paper_button");
-
-paper_button.addEventListener("click", () => {
+// Function to play when human chooses Paper button.
+function play_paper_button() {
     humanSelection = "paper";
     computerSelection = getComputerChoice();
 
@@ -144,14 +122,10 @@ paper_button.addEventListener("click", () => {
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
-})
+}
 
 
-
-/* Event listener for 'Scissors' button */
-let scissors_button = document.getElementById("scissors_button");
-
-scissors_button.addEventListener("click", () => {
+function play_scissors_button() {
     humanSelection = "scissors";
     computerSelection = getComputerChoice();
 
@@ -175,8 +149,37 @@ scissors_button.addEventListener("click", () => {
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
-})
+}
 
+
+/* -----------------------------------------------------------------------------
+------------------------ Game flow starts from here ----------------------------
+----------------------------------------------------------------------------- */
+
+
+/* Initializing scores to zero----------------------------------------------- */
+let humanScore = 0;
+let computerScore = 0;
+
+
+/* Initializing selections to null------------------------------------------- */
+let humanSelection = "";
+let computerSelection = "";
+
+
+/* Event listener for 'Rock' button */
+let rock_button = document.getElementById("rock_button");
+rock_button.addEventListener("click", play_rock_button);
+
+
+/* Event listener for 'Paper' button */
+let paper_button = document.getElementById("paper_button");
+paper_button.addEventListener("click", play_paper_button);
+
+
+/* Event listener for 'Scissors' button */
+let scissors_button = document.getElementById("scissors_button");
+scissors_button.addEventListener("click", play_scissors_button);
 
 
 /* End of the game----------------------------------------------------------- */
