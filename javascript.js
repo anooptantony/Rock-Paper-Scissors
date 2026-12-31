@@ -114,4 +114,66 @@ rock_button.addEventListener("click", () => {
 })
 
 
+/* Event listener for 'Paper' button */
+let paper_button = document.getElementById("paper_button");
+
+paper_button.addEventListener("click", () => {
+    humanSelection = "paper";
+    computerSelection = getComputerChoice();
+
+    /* Displaying choices */
+    let choices_div = document.createElement("div");
+    choices_div.textContent = `Human: ${humanSelection} | Computer: ${computerSelection}`;
+    document.body.appendChild(choices_div);
+
+    /* Displaying winner */
+    let winner_message = playRound(humanSelection, computerSelection);
+    let winner_div = document.createElement("div");
+    winner_div.textContent = `Winner: ${winner_message}`;
+    document.body.appendChild(winner_div);
+
+    /* Displaying scores */
+    let score_div = document.createElement("div");
+    score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
+    document.body.appendChild(score_div);
+
+    /* Displaying a line */
+    let underline_div = document.createElement("div");
+    underline_div.textContent = `---------------------------------------------`;
+    document.body.appendChild(underline_div);
+})
+
+
+
+/* Event listener for 'Scissors' button */
+let scissors_button = document.getElementById("scissors_button");
+
+scissors_button.addEventListener("click", () => {
+    humanSelection = "scissors";
+    computerSelection = getComputerChoice();
+
+    /* Displaying choices */
+    let choices_div = document.createElement("div");
+    choices_div.textContent = `Human: ${humanSelection} | Computer: ${computerSelection}`;
+    document.body.appendChild(choices_div);
+
+    /* Displaying winner */
+    let winner_message = playRound(humanSelection, computerSelection);
+    let winner_div = document.createElement("div");
+    winner_div.textContent = `Winner: ${winner_message}`;
+    document.body.appendChild(winner_div);
+
+    /* Displaying scores */
+    let score_div = document.createElement("div");
+    score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
+    document.body.appendChild(score_div);
+
+    /* Displaying a line */
+    let underline_div = document.createElement("div");
+    underline_div.textContent = `---------------------------------------------`;
+    document.body.appendChild(underline_div);
+})
+
+
+
 /* End of the game----------------------------------------------------------- */
