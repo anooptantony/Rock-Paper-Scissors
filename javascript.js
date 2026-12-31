@@ -69,25 +69,8 @@ function playRound(humanChoice, computerChoice) {
 }
 
 
-/* -----------------------------------------------------------------------------
------------------------- Game flow starts from here ----------------------------
------------------------------------------------------------------------------ */
-
-
-/* Initializing scores to zero----------------------------------------------- */
-let humanScore = 0;
-let computerScore = 0;
-
-
-/* Initializing selections to null------------------------------------------- */
-let humanSelection = "";
-let computerSelection = "";
-
-
-/* Event listener for 'Rock' button */
-let rock_button = document.getElementById("rock_button");
-
-rock_button.addEventListener("click", () => {
+// Function to play when human chooses Rock button.
+function play_rock_button() {
     humanSelection = "rock";
     computerSelection = getComputerChoice();
 
@@ -111,7 +94,27 @@ rock_button.addEventListener("click", () => {
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
-})
+}
+
+
+/* -----------------------------------------------------------------------------
+------------------------ Game flow starts from here ----------------------------
+----------------------------------------------------------------------------- */
+
+
+/* Initializing scores to zero----------------------------------------------- */
+let humanScore = 0;
+let computerScore = 0;
+
+
+/* Initializing selections to null------------------------------------------- */
+let humanSelection = "";
+let computerSelection = "";
+
+
+/* Event listener for 'Rock' button */
+let rock_button = document.getElementById("rock_button");
+rock_button.addEventListener("click", play_rock_button);
 
 
 /* Event listener for 'Paper' button */
