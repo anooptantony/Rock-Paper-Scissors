@@ -18,7 +18,7 @@
 
 # To do in git
 
-Create a UI for displaying the results. 
+Create a UI for displaying the results.
 
 Ensure all of your changes are committed to the rps-ui branch with git status before continuing.
 
