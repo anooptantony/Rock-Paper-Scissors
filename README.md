@@ -10,7 +10,7 @@
 
 # Add a div for displaying results and change all of your console.logs into DOM methods.
 
-Display the running score, and announce a winner of the game once one player reaches 5 points.
+# Display the running score, and announce a winner of the game once one player reaches 5 points.
 
 # You will likely have to refactor (rework/rewrite) your original code to make it work for this. That’s OK!
 
@@ -18,8 +18,9 @@ Display the running score, and announce a winner of the game once one player rea
 
 # To do in git
 
-Once you’re all done with your UI and made sure everything’s satisfactory, ensure all of your changes are committed to the 
-rps-ui branch with git status before continuing.
+Create a UI for displaying the results. 
+
+Ensure all of your changes are committed to the rps-ui branch with git status before continuing.
 
 Now merge the changes from our rps-ui branch back to our main branch.
 

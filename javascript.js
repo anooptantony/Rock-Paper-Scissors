@@ -69,6 +69,31 @@ function playRound(humanChoice, computerChoice) {
 }
 
 
+// Checks for a winner
+function check_winner() {
+    if (humanScore === 5) {
+        let final_winner = document.createElement("div");
+        final_winner.textContent = `Final winner: Human`;
+        document.body.appendChild(final_winner);
+        reset_game();
+    }
+
+    if (computerScore === 5) {
+        let final_winner = document.createElement("div");
+        final_winner.textContent = `Final winner: Computer`;
+        document.body.appendChild(final_winner);
+        reset_game();
+    }
+}
+
+
+// Reset the scores to zero
+function reset_game() {
+    humanScore = 0;
+    computerScore = 0;
+}
+
+
 // Function to play when human chooses Rock button.
 function play_rock_button() {
     humanSelection = "rock";
@@ -94,6 +119,9 @@ function play_rock_button() {
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
+
+    // Checking for a winner
+    check_winner();
 }
 
 
@@ -122,6 +150,9 @@ function play_paper_button() {
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
+
+    // Checking for a winner
+    check_winner();
 }
 
 
@@ -149,6 +180,9 @@ function play_scissors_button() {
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
+
+    // Checking for a winner
+    check_winner();
 }
 
 
@@ -182,4 +216,4 @@ let scissors_button = document.getElementById("scissors_button");
 scissors_button.addEventListener("click", play_scissors_button);
 
 
-// End of the game
+// End of the game--------------------------------------------------------------
