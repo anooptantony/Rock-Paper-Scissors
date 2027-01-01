@@ -1,4 +1,4 @@
-/* This function will randomly choose a value for computer. */
+// This function will randomly choose a value for computer.
 function getComputerChoice() {
     let random_number = Math.floor(Math.random() * 3);
     let computer_choice;
@@ -17,8 +17,8 @@ function getComputerChoice() {
 }
 
 
-/* This function collects the Human & Computer choices, calculate the winner,
-update the score, display the winner and score. */
+// This function collects the Human & Computer choices, calculate the winner,
+// update the score, display the winner and score.
 function playRound(humanChoice, computerChoice) {
     let winner;
 
@@ -74,23 +74,23 @@ function play_rock_button() {
     humanSelection = "rock";
     computerSelection = getComputerChoice();
 
-    /* Displaying choices */
+    // Displaying choices
     let choices_div = document.createElement("div");
     choices_div.textContent = `Human: ${humanSelection} | Computer: ${computerSelection}`;
     document.body.appendChild(choices_div);
 
-    /* Displaying winner */
+    // Displaying winner
     let winner_message = playRound(humanSelection, computerSelection);
     let winner_div = document.createElement("div");
     winner_div.textContent = `Winner: ${winner_message}`;
     document.body.appendChild(winner_div);
 
-    /* Displaying scores */
+    // Displaying scores
     let score_div = document.createElement("div");
     score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
     document.body.appendChild(score_div);
 
-    /* Displaying a line */
+    // Displaying a line
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
@@ -102,23 +102,23 @@ function play_paper_button() {
     humanSelection = "paper";
     computerSelection = getComputerChoice();
 
-    /* Displaying choices */
+    // Displaying choices
     let choices_div = document.createElement("div");
     choices_div.textContent = `Human: ${humanSelection} | Computer: ${computerSelection}`;
     document.body.appendChild(choices_div);
 
-    /* Displaying winner */
+    // Displaying winner
     let winner_message = playRound(humanSelection, computerSelection);
     let winner_div = document.createElement("div");
     winner_div.textContent = `Winner: ${winner_message}`;
     document.body.appendChild(winner_div);
 
-    /* Displaying scores */
+    // Displaying scores
     let score_div = document.createElement("div");
     score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
     document.body.appendChild(score_div);
 
-    /* Displaying a line */
+    // Displaying a line
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
@@ -129,23 +129,23 @@ function play_scissors_button() {
     humanSelection = "scissors";
     computerSelection = getComputerChoice();
 
-    /* Displaying choices */
+    // Displaying choices
     let choices_div = document.createElement("div");
     choices_div.textContent = `Human: ${humanSelection} | Computer: ${computerSelection}`;
     document.body.appendChild(choices_div);
 
-    /* Displaying winner */
+    // Displaying winner
     let winner_message = playRound(humanSelection, computerSelection);
     let winner_div = document.createElement("div");
     winner_div.textContent = `Winner: ${winner_message}`;
     document.body.appendChild(winner_div);
 
-    /* Displaying scores */
+    // Displaying scores
     let score_div = document.createElement("div");
     score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
     document.body.appendChild(score_div);
 
-    /* Displaying a line */
+    // Displaying a line
     let underline_div = document.createElement("div");
     underline_div.textContent = `---------------------------------------------`;
     document.body.appendChild(underline_div);
@@ -153,33 +153,33 @@ function play_scissors_button() {
 
 
 /* -----------------------------------------------------------------------------
------------------------- Game flow starts from here ----------------------------
+------------------------ Game flow starts here ---------------------------------
 ----------------------------------------------------------------------------- */
 
 
-/* Initializing scores to zero----------------------------------------------- */
+// Initializing scores to zero
 let humanScore = 0;
 let computerScore = 0;
 
 
-/* Initializing selections to null------------------------------------------- */
+// Initializing selections to null
 let humanSelection = "";
 let computerSelection = "";
 
 
-/* Event listener for 'Rock' button */
+// Event listener for 'Rock' button
 let rock_button = document.getElementById("rock_button");
 rock_button.addEventListener("click", play_rock_button);
 
 
-/* Event listener for 'Paper' button */
+// Event listener for 'Paper' button
 let paper_button = document.getElementById("paper_button");
 paper_button.addEventListener("click", play_paper_button);
 
 
-/* Event listener for 'Scissors' button */
+// Event listener for 'Scissors' button
 let scissors_button = document.getElementById("scissors_button");
 scissors_button.addEventListener("click", play_scissors_button);
 
 
-/* End of the game----------------------------------------------------------- */
+// End of the game
