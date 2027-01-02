@@ -102,24 +102,14 @@ function play_rock_button() {
     // Displaying Human choice
     let choice_human = document.getElementById("choice_human");
     let human_choice_div = document.getElementById("human_choice_div");
-
-    if (human_choice_div === "") {
-        human_choice_div.textContent = humanSelection;
-    } else {
-        human_choice_div.textContent = humanSelection;
-    }
-
+    human_choice_div.textContent = humanSelection.charAt(0).toUpperCase() + humanSelection.slice(1).toLowerCase();
+    
 
     // Displaying Computer choice
     let choice_computer = document.getElementById("choice_computer");
     let computer_choice_div = document.getElementById("computer_choice_div");
-
-    if (computer_choice_div === "") {
-        computer_choice_div.textContent = computerSelection;
-    } else {
-        computer_choice_div.textContent = computerSelection;
-    }
-
+    computer_choice_div.textContent = computerSelection.charAt(0).toUpperCase() + computerSelection.slice(1).toLowerCase();
+   
 
     // Displaying winner
     let winner_message = playRound(humanSelection, computerSelection);
@@ -150,23 +140,13 @@ function play_paper_button() {
     // Displaying Human choice
     let choice_human = document.getElementById("choice_human");
     let human_choice_div = document.getElementById("human_choice_div");
-
-    if (human_choice_div === "") {
-        human_choice_div.textContent = humanSelection;
-    } else {
-        human_choice_div.textContent = humanSelection;
-    }
-
+    human_choice_div.textContent = humanSelection.charAt(0).toUpperCase() + humanSelection.slice(1).toLowerCase();
+    
 
     // Displaying Computer choice
     let choice_computer = document.getElementById("choice_computer");
     let computer_choice_div = document.getElementById("computer_choice_div");
-
-    if (computer_choice_div === "") {
-        computer_choice_div.textContent = computerSelection;
-    } else {
-        computer_choice_div.textContent = computerSelection;
-    }
+    computer_choice_div.textContent = computerSelection.charAt(0).toUpperCase() + computerSelection.slice(1).toLowerCase();
 
 
     // Displaying winner
@@ -197,23 +177,13 @@ function play_scissors_button() {
     // Displaying Human choice
     let choice_human = document.getElementById("choice_human");
     let human_choice_div = document.getElementById("human_choice_div");
-
-    if (human_choice_div === "") {
-        human_choice_div.textContent = humanSelection;
-    } else {
-        human_choice_div.textContent = humanSelection;
-    }
-
+    human_choice_div.textContent = humanSelection.charAt(0).toUpperCase() + humanSelection.slice(1).toLowerCase();
+    
 
     // Displaying Computer choice
     let choice_computer = document.getElementById("choice_computer");
     let computer_choice_div = document.getElementById("computer_choice_div");
-
-    if (computer_choice_div === "") {
-        computer_choice_div.textContent = computerSelection;
-    } else {
-        computer_choice_div.textContent = computerSelection;
-    }
+    computer_choice_div.textContent = computerSelection.charAt(0).toUpperCase() + computerSelection.slice(1).toLowerCase();
 
 
     // Displaying winner

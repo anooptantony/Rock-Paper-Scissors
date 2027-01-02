@@ -143,14 +143,34 @@ body {
     font-weight: bold;
 }
 
+#choice_human {
+    display: flex;
+    gap: 30px;
+}
+
 #human_text {
     font-size: large;
+    font-weight: bold;
     text-align: left;
+}
+
+#human_choice_div {
+    font-size: large;
+}
+
+#choice_computer {
+    display: flex;
+    gap: 12px;
 }
 
 #computer_text {
     font-size: large;
+    font-weight: bold;
     text-align: left;
+}
+
+#computer_choice_div {
+    font-size: large;
 }
 
 .score {
@@ -170,11 +190,13 @@ body {
 
 #human_score_text {
     font-size: large;
+    font-weight: bold;
     text-align: left;
 }
 
 #computer_score_text {
     font-size: large;
+    font-weight: bold;
     text-align: left;
 }
 
