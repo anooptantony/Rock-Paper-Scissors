@@ -55,7 +55,7 @@ body {
 }
 
 #rock_button {
-    background-color: rgb(85, 211, 206);
+    background-color: rgb(118, 211, 208);
     border-radius: 30px;
     border: 0ch;
     color:rgb(3, 93, 108);
@@ -93,7 +93,7 @@ body {
 }
 
 #scissors_button {
-    background-color: rgb(217, 55, 30);
+    background-color: rgb(246, 242, 14);
     border-radius: 30px;
     border: 0ch;
     color: #650513;
