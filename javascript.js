@@ -130,11 +130,28 @@ function play_paper_button() {
     humanSelection = "paper";
     computerSelection = getComputerChoice();
 
-    // Displaying choices
-    let choices_div = document.createElement("div");
-    choices_div.textContent = `Human: ${humanSelection} | Computer: ${computerSelection}`;
-    document.body.appendChild(choices_div);
+    // Displaying Human choice
+    let choice_human = document.getElementById("choice_human");
+    let human_choice_div = document.getElementById("human_choice_div");
 
+    if (human_choice_div === "") {
+        human_choice_div.textContent = humanSelection;
+    } else {
+        human_choice_div.textContent = humanSelection;
+    }
+
+
+    // Displaying Computer choice
+    let choice_computer = document.getElementById("choice_computer");
+    let computer_choice_div = document.getElementById("computer_choice_div");
+
+    if (computer_choice_div === "") {
+        computer_choice_div.textContent = computerSelection;
+    } else {
+        computer_choice_div.textContent = computerSelection;
+    }
+
+    
     // Displaying winner
     let winner_message = playRound(humanSelection, computerSelection);
     let winner_div = document.createElement("div");
