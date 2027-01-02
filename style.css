@@ -27,7 +27,7 @@ body {
 }
 
 #hero {
-    background-color: #eae4e9;
+    background-color: #e7e2e6;
     border-radius: 8px;
     display: flex;
     flex-direction: column;
@@ -38,7 +38,7 @@ body {
 #hero_text {
     align-items: center;
     background-color: white;
-    border: 5px solid #d5aece;
+    border: 1px solid #d5aece;
     border-radius: 10px;
     color: #560852;
     display: flex;
@@ -112,16 +112,17 @@ body {
 }
 
 .result_container {
-    background-color: beige;
+    border-radius: 8px;
     display: flex;
     gap: 10px;
+    margin-top: 8px;
 }
 
 .box {
     width: 150px;
     height: 150px;
     padding: 20px;
-    border: 2px solid #333;
+    border: 0ch;
     border-radius: 8px;
     display: flex;
     text-align: center;
@@ -148,4 +149,19 @@ body {
 
 #computer_text {
     text-align: left;
+}
+
+.winner {
+    background-color: #f5efe6;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#winner_heading {
+    background-color: #e3e190;
+    border-radius: 8px;
+    color: #75732b;
+    font-size: 25px;
+    font-weight: bold;
 }
