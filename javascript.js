@@ -145,15 +145,18 @@ function play_paper_button() {
 
 
     // Displaying winner
-    let winner_message = playRound(humanSelection, computerSelection);
-    let winner_div = document.createElement("div");
-    winner_div.textContent = `Winner: ${winner_message}`;
-    document.body.appendChild(winner_div);
+    let winner_name = document.getElementById("winner_name");
+    winner_name.textContent = playRound(humanSelection, computerSelection);
 
-    // Displaying scores
-    let score_div = document.createElement("div");
-    score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
-    document.body.appendChild(score_div);
+
+    // Displaying Human score
+    let human_score = document.getElementById("human_score");
+    human_score.textContent = humanScore;
+
+
+    // Displaying Computer score
+    let computer_score = document.getElementById("computer_score");
+    computer_score.textContent = computerScore;
 
 
     // Checking for a winner
@@ -176,15 +179,18 @@ function play_scissors_button() {
 
 
     // Displaying winner
-    let winner_message = playRound(humanSelection, computerSelection);
-    let winner_div = document.createElement("div");
-    winner_div.textContent = `Winner: ${winner_message}`;
-    document.body.appendChild(winner_div);
+    let winner_name = document.getElementById("winner_name");
+    winner_name.textContent = playRound(humanSelection, computerSelection);
 
-    // Displaying scores
-    let score_div = document.createElement("div");
-    score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
-    document.body.appendChild(score_div);
+
+    // Displaying Human score
+    let human_score = document.getElementById("human_score");
+    human_score.textContent = humanScore;
+
+
+    // Displaying Computer score
+    let computer_score = document.getElementById("computer_score");
+    computer_score.textContent = computerScore;
 
 
     // Checking for a winner
