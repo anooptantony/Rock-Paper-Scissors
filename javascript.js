@@ -100,32 +100,29 @@ function play_rock_button() {
     computerSelection = getComputerChoice();
 
     // Displaying Human choice
-    let choice_human = document.getElementById("choice_human");
     let human_choice_div = document.getElementById("human_choice_div");
     human_choice_div.textContent = humanSelection.charAt(0).toUpperCase() + humanSelection.slice(1).toLowerCase();
     
 
     // Displaying Computer choice
-    let choice_computer = document.getElementById("choice_computer");
     let computer_choice_div = document.getElementById("computer_choice_div");
     computer_choice_div.textContent = computerSelection.charAt(0).toUpperCase() + computerSelection.slice(1).toLowerCase();
    
 
     // Displaying winner
-    let winner_message = playRound(humanSelection, computerSelection);
-    let winner_div = document.createElement("div");
-    winner_div.textContent = `Winner: ${winner_message}`;
-    document.body.appendChild(winner_div);
+    let winner_name = document.getElementById("winner_name");
+    winner_name.textContent = playRound(humanSelection, computerSelection);
 
-    // Displaying scores
-    let score_div = document.createElement("div");
-    score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
-    document.body.appendChild(score_div);
 
-    // Displaying a line
-    let underline_div = document.createElement("div");
-    underline_div.textContent = `---------------------------------------------`;
-    document.body.appendChild(underline_div);
+    // Displaying Human score
+    let human_score = document.getElementById("human_score");
+    human_score.textContent = humanScore;
+
+
+    // Displaying Computer score
+    let computer_score = document.getElementById("computer_score");
+    computer_score.textContent = computerScore;
+
 
     // Checking for a winner
     check_winner();
@@ -138,13 +135,11 @@ function play_paper_button() {
     computerSelection = getComputerChoice();
 
     // Displaying Human choice
-    let choice_human = document.getElementById("choice_human");
     let human_choice_div = document.getElementById("human_choice_div");
     human_choice_div.textContent = humanSelection.charAt(0).toUpperCase() + humanSelection.slice(1).toLowerCase();
     
 
     // Displaying Computer choice
-    let choice_computer = document.getElementById("choice_computer");
     let computer_choice_div = document.getElementById("computer_choice_div");
     computer_choice_div.textContent = computerSelection.charAt(0).toUpperCase() + computerSelection.slice(1).toLowerCase();
 
@@ -160,10 +155,6 @@ function play_paper_button() {
     score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
     document.body.appendChild(score_div);
 
-    // Displaying a line
-    let underline_div = document.createElement("div");
-    underline_div.textContent = `---------------------------------------------`;
-    document.body.appendChild(underline_div);
 
     // Checking for a winner
     check_winner();
@@ -175,13 +166,11 @@ function play_scissors_button() {
     computerSelection = getComputerChoice();
 
     // Displaying Human choice
-    let choice_human = document.getElementById("choice_human");
     let human_choice_div = document.getElementById("human_choice_div");
     human_choice_div.textContent = humanSelection.charAt(0).toUpperCase() + humanSelection.slice(1).toLowerCase();
     
 
     // Displaying Computer choice
-    let choice_computer = document.getElementById("choice_computer");
     let computer_choice_div = document.getElementById("computer_choice_div");
     computer_choice_div.textContent = computerSelection.charAt(0).toUpperCase() + computerSelection.slice(1).toLowerCase();
 
@@ -197,10 +186,6 @@ function play_scissors_button() {
     score_div.textContent = `Human score: ${humanScore} | Computer score: ${computerScore}`;
     document.body.appendChild(score_div);
 
-    // Displaying a line
-    let underline_div = document.createElement("div");
-    underline_div.textContent = `---------------------------------------------`;
-    document.body.appendChild(underline_div);
 
     // Checking for a winner
     check_winner();

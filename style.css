@@ -160,7 +160,7 @@ body {
 
 #choice_computer {
     display: flex;
-    gap: 12px;
+    gap: 11px;
 }
 
 #computer_text {
@@ -188,10 +188,20 @@ body {
     font-weight: bold;
 }
 
+#score_human {
+    display: flex;
+    gap: 30px;
+}
+
 #human_score_text {
     font-size: large;
     font-weight: bold;
     text-align: left;
+}
+
+#score_computer {
+    display: flex;
+    gap: 11px;
 }
 
 #computer_score_text {
@@ -213,4 +223,10 @@ body {
     color: #0b6f38;
     font-size: 25px;
     font-weight: bold;
+}
+
+#winner_name {
+    color:rgb(49, 32, 233);
+    font-weight: bolder;
+    font-size: xx-large;
 }
