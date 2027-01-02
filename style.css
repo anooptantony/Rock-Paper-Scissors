@@ -144,10 +144,12 @@ body {
 }
 
 #human_text {
+    font-size: large;
     text-align: left;
 }
 
 #computer_text {
+    font-size: large;
     text-align: left;
 }
 
