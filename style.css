@@ -96,7 +96,7 @@ body {
     background-color: rgb(251, 249, 101);
     border-radius: 30px;
     border: 0ch;
-    color: #650513;
+    color: rgb(148, 146, 13);
     font-size: 25px;
     font-weight: bold;
     height: 80px;
@@ -179,16 +179,16 @@ body {
 }
 
 .winner {
-    background-color: #a7ecdd;
+    background-color: #53df92;
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
 #winner_heading {
-    background-color: #78cab9;
+    background-color: #5abd87;
     border-radius: 8px;
-    color: #144f6f;
+    color: #0b6f38;
     font-size: 25px;
     font-weight: bold;
 }
