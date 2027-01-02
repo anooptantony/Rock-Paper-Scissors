@@ -69,8 +69,8 @@ body {
 }
 
 #rock_button:active {
-  transform: scale(0.95) translateY(2px);
-  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+    transform: scale(0.95) translateY(2px);
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
 }
 
 #paper_button {
@@ -88,8 +88,8 @@ body {
 }
 
 #paper_button:active {
-  transform: scale(0.95) translateY(2px);
-  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+    transform: scale(0.95) translateY(2px);
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
 }
 
 #scissors_button {
@@ -107,6 +107,45 @@ body {
 }
 
 #scissors_button:active {
-  transform: scale(0.95) translateY(2px);
-  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+    transform: scale(0.95) translateY(2px);
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2);
+}
+
+.result_container {
+    background-color: beige;
+    display: flex;
+    gap: 10px;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+    border: 2px solid #333;
+    border-radius: 8px;
+    display: flex;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.choice {
+    background-color: #ddb6b6;
+    display: flex;
+    flex-direction: column;
+}
+
+#choice_heading {
+    background-color: #e47575;
+    border-radius: 8px;
+    color: #722727;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#human_text {
+    text-align: left;
+}
+
+#computer_text {
+    text-align: left;
 }
