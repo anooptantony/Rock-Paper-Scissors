@@ -153,17 +153,42 @@ body {
     text-align: left;
 }
 
-.winner {
+.score {
     background-color: #f5efe6;
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-#winner_heading {
+#score_heading {
     background-color: #e3e190;
     border-radius: 8px;
     color: #75732b;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#human_score_text {
+    font-size: large;
+    text-align: left;
+}
+
+#computer_score_text {
+    font-size: large;
+    text-align: left;
+}
+
+.winner {
+    background-color: #a7ecdd;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#winner_heading {
+    background-color: #78cab9;
+    border-radius: 8px;
+    color: #144f6f;
     font-size: 25px;
     font-weight: bold;
 }
